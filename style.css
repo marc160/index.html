@@ -1,0 +1,205 @@
+.flex-column{
+    display:flex;
+}
+.cycle-title{
+    text-align: center;
+}
+.innova-title{
+text-decoration: underline;
+font-size: 26px;
+}
+.qatar-title{
+    font-size: 20px;
+    color: red;
+}
+.usa-title{
+    text-decoration: underline;
+    color:#800000;
+}
+.america-title{
+    font-style: italic;
+    color: #FFFFFF;
+    background-color: #FFFF00;
+}
+.grid-column{
+    display: grid;
+    grid-template-columns: 50% 30% 20%;
+    justify-content:space-between;
+}
+table,th,td{
+    border: 1px solid purple;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 5px 10px 15px 20px;
+    letter-spacing: 2px;
+    line-height: 10px;
+}
+.hyundai-column{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+h1{
+    color:hsl(240, 100%, 50%)
+}
+p,h2{
+    padding: 10px;
+}
+h2{
+    color:black;
+    text-align: center;
+}
+.table2{
+    margin-top: 20px;
+}
+.images{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: space-between;
+    margin-top: 20px;
+    border: 10px double green;
+    border-radius: 5px;
+}
+.tcs-form{
+    border: 10px solid gray;
+    padding: 0px 0px 10px 10px;
+    border-radius: 5px;
+    margin-top: 40px;
+    background: lightpink url(https://www.mgsarchitecture.in/images/Projects/520-TCS-Campus-Siruseri.jpg) no-repeat center/cover scroll;
+    margin-left: 450px;
+    margin-right: 410px;
+}
+.text{
+    display: grid;
+    grid-template-columns: auto auto;
+    border: 6px solid gray;
+}
+h6{
+    color: brown;
+    font-size: 20px;
+    text-align: center;
+}
+.table3{
+    margin-top: 60px;
+}
+.company{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    align-items: center;
+}
+.feedback form{
+   border: 10px solid gray;
+    padding: 0px 0px 10px 30px;
+    border-radius: 5px;
+    margin-top: 40px;
+    background-color: lightgreen;
+    margin-left: 450px;
+    margin-right: 410px;
+    background-image: url(https://images.ctfassets.net/i3tkg7dt3kro/63FGq7L4NaWBLjl27vDtdZ/2e076e0c74a7c22ad3ed3bd44ec11086/6-11_Meaning-of-Sunflowers_Images.jpg?w=1920&fm=webp&q=70);
+}
+h6{
+    text-shadow: 10px 20px green;
+}
+.flex-immage{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.textile-stores{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    padding: 30px;
+    background-image: url(https://images.ctfassets.net/i3tkg7dt3kro/63FGq7L4NaWBLjl27vDtdZ/2e076e0c74a7c22ad3ed3bd44ec11086/6-11_Meaning-of-Sunflowers_Images.jpg?w=1920&fm=webp&q=70);
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-clip: content-box;
+    background-origin: border-box;
+}
+.hcl-form{
+    border: 10px solid red;
+    padding: 0px 0px 10px 15px;
+    border-radius: 5px;
+    margin-top: 40px;
+    background-color: lightgrey;
+    margin-left: 450px;
+    margin-right: 410px;
+}
+h2:hover{
+    color: red;
+}
+h5,h7{
+    font-style: italic;
+}
+h4::first-letter{
+    font-size: 30px;
+}
+input[type=text]{
+    border: 2px solid palevioletred;
+}
+input[type="password"]{
+    border: 2px solid palevioletred;
+}
+input[type="number"]{
+    border: 2px solid palevioletred;
+}
+input[type="email"]{
+    border: 2px solid palevioletred;
+}
+input[type="file"]{
+    border: 2px solid palevioletred;
+}
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background: #FFFF00;
+}
+::-webkit-scrollbar-thumb{
+    background: pink;
+}
+::-webkit-scrollbar-thumb:hover{
+    background: #333;
+}
+.front-end{
+    width:600px;
+    height:80px;
+    overflow: auto;
+}
+.front-end::-webkit-scrollbar-track{
+    background: #800000;
+}
+.front-end::-webkit-scrollbar-thumb{
+    background: chocolate;
+    border-radius: 5px;
+}
+*{
+    margin: 6px;
+}
+#heading{
+    background-color: lightgoldenrodyellow;
+    color: blueviolet;
+}
+div h8{
+    color: #800000;
+}
+div>p{
+    background-color: yellow;
+}
+.text{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLCModUBHWUpxHl7w4GkWL7l-Ybf7F38aKGg&s);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-origin: border-box;
+}
+p::first-letter{
+    font-size: 20px;
+}
+h8:active{
+    color: #FFFF00;
+}

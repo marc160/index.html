@@ -1,0 +1,85 @@
+h1{
+    color:hsl(133, 100%, 50%);
+}
+img{
+    color: hsl(347, 100%, 50%);
+}
+body{
+    padding: 10px;
+    margin-left: 10px;
+    background-image: url(qatar.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-clip: border-box;
+}
+.sutherland{
+    color: #222;
+    font-size: 20px;
+}
+.lists-column{
+    display: flex;
+}
+dt{
+    color: #fff;
+    background-color: rgb(255, 0, 64);
+}
+ol{
+    color: hsl(152, 100%, 50%);
+}
+table,th,td{
+    border-collapse: collapse;
+    padding: 10px;
+}
+*{
+    margin: 0;
+}
+div>p{
+    color: green;
+}
+div p{
+    font-size: 20px;
+}
+#header{
+    font-size: 20px;
+    background-color: yellowgreen;
+}
+::-webkit-scrollbar{
+   width: 15px; 
+}
+::-webkit-scrollbar-track{
+    background: lightsalmon;
+}
+::-webkit-scrollbar-thumb{
+    background: grey;
+}
+::-webkit-scrollbar-thumb:hover{
+    background: brown;
+}
+.box{
+    width: 600px;
+    height: 80px;
+    overflow: auto;
+}
+.box::-webkit-scrollbar-track{
+    background: yellow;
+}
+.box::-webkit-scrollbar-thumb{
+    background: black;
+    border-radius: 10px;
+}
+.paragraph{
+    border: 5px solid brown;
+}
+h6,h7{
+    font-family: sans-serif;
+}
+h7:hover{
+    color: yellow;
+}
+h7::first-letter{
+    font-size: 40px;
+}
+@media screen and (min-width:481px){
+
+}

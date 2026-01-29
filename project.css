@@ -1,0 +1,161 @@
+.navbar{
+    font-size: 20px;
+    background-color: white;
+}
+@media (min-width:769px) and (max-width:1000px) {
+    h2{
+        background-color: aqua;
+        font-size: 30px;
+    }
+}
+.ul{
+    text-align: center;
+    border-bottom: 2px solid #002c5f;
+}
+.button{
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: space-between;
+}
+.img{
+    padding-right: 20px;
+    margin-left: 0px;
+}
+h1{
+    font-size: 27px;
+    line-height: 32px;
+    padding-bottom: 25px;
+    text-align: center;
+}
+*{
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+.car-img{
+    display: flex;
+    justify-content: space-evenly;
+    height: auto;
+    padding: 10px;
+}
+.new{
+    color: white;
+    background-color: #002c5f;
+    padding-top: 50px;
+    padding-bottom: 20px;
+    margin-top: 10px;
+}
+.cars1{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-between;
+}
+.know-more{
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 70px;
+    text-align: center;
+}
+.box{
+    border: 10px solid gray;
+    padding: 0px 0px 10px 30px;
+    border-radius: 5px;
+    margin-top: 40px;
+    background-color: lightgreen;
+    margin-left: 450px;
+    margin-right: 410px;
+}
+.social{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.units{
+    background-image: url('https://www.hyundai.com/content/dam/hyundai/in/en/data/Instagram/social/whatsnewmillon.jpg');
+    background-size: 200px 200%;
+    background-repeat: no-repeat;
+    width: 400px;
+}
+.intro{
+    background-image: url('https://www.hyundai.com/content/dam/hyundai/in/en/data/Instagram/social/extercngextrim.jpg');
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+    width: 300px;
+}
+.motor{
+    background-image: url('https://www.hyundai.com/content/dam/hyundai/in/en/data/Instagram/social/nitinsocial.jpg');
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+}
+.reasons{
+    width: 400px;
+    height: auto;
+    margin: 5px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border: 1px #333333 solid;
+}
+.choose{
+    width: 400px;
+    height: auto;
+    margin: 5px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border: 1px #333333 solid;
+}
+.brands{
+    width: 400px;
+    height: auto;
+    margin: 5px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border: 1px #333333 solid;
+}
+.blog{
+    display: flex;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color: #333333;
+}
+::-webkit-scrollbar-thumb{
+    background-color: gray;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover{
+    background-color: palevioletred;
+}
+.Hyundai{
+     border: 10px solid gray;
+    padding: 0px 0px 10px 10px;
+    border-radius: 5px;
+    margin-top: 40px;
+    background-color: lightblue;
+}
+.Locations{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-evenly;
+}
+.conclusion{
+    background-color: #333333;
+    padding-top: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+}
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    margin-bottom: 5px;
+    text-align: left;
+    letter-spacing: .5px;
+    display: block;
+    #002c5f !important
